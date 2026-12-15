@@ -16,3 +16,9 @@ env/
 
 # macOS
 .DS_Store
+.env
+.venv/
+__pycache__/
+ai_visibility_history.csv
+*.db
+cat .gitignore
